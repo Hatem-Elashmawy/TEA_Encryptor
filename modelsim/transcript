@@ -1,0 +1,6 @@
+# project new . proj
+# Loading project proj
+#  project open proj.mpf
+#  project addfile ../db/tea_encryptor.sv
+#  project addfile ../tb/tea_encryptor_tb.sv
+#  quit
